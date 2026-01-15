@@ -1,0 +1,2091 @@
+{
+	"main-menu": {
+		"个人站点": {
+			"href": "#个人站点",
+			"icon": "fa-solid fa-home",
+			"title": "个人站点"
+		},
+		"网页托管": {
+			"href": "#网页托管",
+			"icon": "fa-solid fa-file-code",
+			"title": "网页托管"
+		},
+		"AI站点": {
+			"href": "#AI站点",
+			"icon": "fa-solid fa-laptop",
+			"title": "AI站点"
+		},
+		"网络服务": {
+			"href": "#网络服务",
+			"icon": "fa-solid fa-cloud",
+			"title": "网络服务"
+		},
+		"网盘邮箱": {
+			"href": "#网盘邮箱",
+			"icon": "fa-solid fa-inbox",
+			"title": "网盘邮箱"
+		},
+		"网页工具": {
+			"href": "#网页工具",
+			"icon": "fa-solid fa-wrench",
+			"title": "网页工具"
+		},
+		"站长工具": {
+			"href": "#站长工具",
+			"icon": "fa-solid fa-globe",
+			"title": "站长工具"
+		},
+		"技术工具": {
+			"href": "#技术工具",
+			"icon": "fa-solid fa-bug",
+			"title": "技术工具"
+		},
+		"影音娱乐": {
+			"href": "#影音娱乐",
+			"icon": "fa-brands fa-youtube",
+			"title": "影音娱乐"
+		},
+		"赛题平台": {
+			"href": "#赛题平台",
+			"icon": "fa-solid fa-dragon",
+			"title": "赛题平台"
+		},
+		"学术资源": {
+			"href": "#学术资源",
+			"icon": "fa-solid fa-graduation-cap",
+			"title": "学术资源"
+		},
+		"设计素材": {
+			"href": "#设计素材",
+			"icon": "fa-solid fa-marker",
+			"title": "设计素材"
+		},
+		"论坛博客": {
+			"href": "#论坛博客",
+			"icon": "fa-solid fa-blog",
+			"title": "论坛博客"
+		},
+		"AI公益": {
+			"href": "AI公益",
+			"icon": "fa-solid fa-thumbs-up",
+			"title": "AI公益"
+		},
+
+		"其他": {
+			"href": "#其他",
+			"icon": "fa-solid fa-star",
+			"title": "其他"
+		}
+	},
+	"search": {
+		"常用": [{
+				"id": "type-baidu",
+				"value": "https://www.baidu.com/s?wd=",
+				"placeholder": "百度一下，你就知道",
+				"name": "百度",
+				"color": "#2100e0"
+			},
+			{
+				"id": "type-bing1",
+				"value": "https://cn.bing.com/search?q=",
+				"placeholder": "微软 Bing 搜索",
+				"name": "Bing",
+				"color": "#007daa"
+			},
+			{
+				"id": "type-google",
+				"value": "https://www.google.com/search?q=",
+				"placeholder": "谷歌搜索",
+				"name": "Google",
+				"color": "#4285f4"
+			},
+			{
+				"id": "type-bili1",
+				"value": "https://search.bilibili.com/all?keyword=",
+				"placeholder": "哔哩哔哩搜索",
+				"name": "BiliBili",
+				"color": "#00a1d6"
+			},
+			{
+				"id": "type-git1",
+				"value": "https://github.com/search?utf8=%E2%9C%93&q=",
+				"placeholder": "搜索 Github 仓库",
+				"name": "Github",
+				"color": "#000000"
+			}
+		],
+		"搜索": [{
+				"id": "type-search",
+				"value": "https://www.baidu.com/s?wd=",
+				"placeholder": "百度一下，你就知道",
+				"name": "百度",
+				"color": "#2319dc"
+			},
+			{
+				"id": "type-bing",
+				"value": "https://cn.bing.com/search?q=",
+				"placeholder": "微软 Bing 搜索",
+				"name": "Bing",
+				"color": "#007daa"
+			},
+			{
+				"id": "type-google1",
+				"value": "https://www.google.com/search?q=",
+				"placeholder": "谷歌搜索",
+				"name": "Google",
+				"color": "#3b83fa"
+			},
+			{
+				"id": "type-sogo",
+				"value": "https://www.sogou.com/web?query=",
+				"placeholder": "搜狗搜索",
+				"name": "搜狗",
+				"color": "#ff5943"
+			},
+			{
+				"id": "type-bili",
+				"value": "https://search.bilibili.com/all?keyword=",
+				"placeholder": "bilibili 搜索",
+				"name": "BiliBili",
+				"color": "#00a1d6"
+			},
+			{
+				"id": "type-git",
+				"value": "https://github.com/search?utf8=%E2%9C%93&q=",
+				"placeholder": "搜索 Github 仓库",
+				"name": "Github",
+				"color": "#1D2E47"
+			}
+		],
+		"工具": [{
+				"id": "type-ping",
+				"value": "https://www.cesu.net/ping/",
+				"placeholder": "只输 ip 地址",
+				"name": "PING检测",
+				"color": "#00599e"
+			},
+			{
+				"id": "type-links",
+				"value": "https://link.chinaz.com/",
+				"placeholder": "请输入网址 ( 不带http:// )",
+				"name": "友链检测",
+				"color": "#B1ED69"
+			},
+			{
+				"id": "type-https",
+				"value": "https://stool.chinaz.com/https?url=",
+				"placeholder": "请输入网址 ( 不带http:// )",
+				"name": "HTTPS检测",
+				"color": "#f00"
+			}
+		],
+		"社区": [{
+				"id": "type-zhihu",
+				"value": "https://www.zhihu.com/search?type=content&q=",
+				"placeholder": "知乎，与你分享刚编的故事",
+				"name": "知乎",
+				"color": "#0084ff"
+			},
+			{
+				"id": "type-52pojie",
+				"value": "https://www.52pojie.cn/search.php?mod=forum&searchid=11382&orderby=lastpost&ascdesc=desc&searchsubmit=yes&kw=",
+				"placeholder": "请输入搜索内容",
+				"name": "吾爱破解",
+				"color": "#e21010"
+			},
+			{
+				"id": "type-kanxue",
+				"value": "https://bbs.kanxue.com/search-",
+				"placeholder": "社区关键词 回车搜索",
+				"name": "看雪",
+				"color": "#3cb0f1"
+			},
+			{
+				"id": "type-stack",
+				"value": "https://stackoverflow.com/search?q=",
+				"placeholder": "Search...",
+				"name": "Stack Overflow",
+				"color": "#f48024"
+			},
+			{
+				"id": "type-juejin",
+				"value": "https://juejin.cn/search?query=",
+				"placeholder": "探索稀土掘金",
+				"name": "稀土掘金",
+				"color": "#1e80ff"
+			},
+			{
+				"id": "type-csdn",
+				"value": "https://juejin.cn/search?query=",
+				"placeholder": "CSDN search",
+				"name": "CSDN",
+				"color": "#fb5430"
+			},
+			{
+				"id": "type-douban",
+				"value": "https://www.douban.com/search?q=",
+				"placeholder": "豆瓣",
+				"name": "豆瓣",
+				"color": "#55a300"
+			}
+		],
+		"生活": [{
+				"id": "type-taobao1",
+				"value": "https://s.taobao.com/search?q=",
+				"placeholder": "搜索宝贝",
+				"name": "淘宝",
+				"color": "#f40"
+			},
+			{
+				"id": "type-jd",
+				"value": "https://search.jd.com/Search?keyword=",
+				"placeholder": "商品搜索",
+				"name": "京东",
+				"color": "#c91623"
+			},
+			{
+				"id": "type-xiachufang",
+				"value": "http://www.xiachufang.com/search/?keyword=",
+				"placeholder": "搜索菜谱、食材",
+				"name": "下厨房",
+				"color": "#dd3915"
+			},
+			{
+				"id": "type-xiangha",
+				"value": "https://www.xiangha.com/so/?q=caipu&s=",
+				"placeholder": "搜菜谱、食材",
+				"name": "香哈菜谱",
+				"color": "#930"
+			},
+			{
+				"id": "type-xiaohongshu",
+				"value": "https://www.xiaohongshu.com/search_result?keyword=",
+				"placeholder": "搜索小红书",
+				"name": "小红书",
+				"color": "#ff1e3e"
+			},
+			{
+				"id": "type-douyin",
+				"value": "https://www.douyin.com/search/",
+				"placeholder": "搜索你感兴趣的内容",
+				"name": "抖音",
+				"color": "#2e1a2d"
+			}
+		]
+	},
+	"links": {
+		"个人站点": [{
+				"name": "闲云导航",
+				"url": "https://dh.xyf111.top",
+				"img": "liuling.png",
+				"desc": "简洁高效的上网导航和搜索入口"
+			},
+			{
+				"name": "openList",
+				"url": "https://alist.xyf111.top",
+				"img": "openList.png",
+				"desc": "网盘集合"
+			},
+			{
+				"name": "微信传输助手",
+				"url": "https://filehelper.weixin.qq.com/",
+				"img": "weixin.png",
+				"desc": "使用文件传输助手，手机电脑轻松互传文件"
+			}
+		],
+		"网页托管": [{
+				"name": "Wayne-Nav",
+				"url": "https://fanyanbalin.github.io/nav",
+				"img": "github.png",
+				"desc": "纯静态导航网站，精挑细选优质书签"
+			},
+			{
+				"name": "NavHub",
+				"url": "https://fanyanbalin.github.io/NavHub/",
+				"img": "github.png",
+				"desc": "轻量、优雅且功能强大的纯前端个人导航/起始页"
+			},
+			{
+				"name": "软鸭",
+				"url": "https://fanyanbalin.github.io/nav/ruanya/",
+				"img": "github.png",
+				"desc": "嘎~ 乐就对了"
+			},
+			{
+				"name": "蔚蓝IT实用工具集",
+				"url": "https://itools-c0d6d0ca.maozi.io",
+				"img": "maozi.png",
+				"desc": "为开发者和设计师提供高效易用的在线工具，提升您的工作效率"
+			},
+			{
+				"name": "Gitee-img",
+				"url": "https://img1-9fibg0ca.maozi.io",
+				"img": "maozi.png",
+				"desc": "精选壁纸"
+			},
+			{
+				"name": "Github-img",
+				"url": "https://img-g1zn20ca.maozi.io",
+				"img": "maozi.png",
+				"desc": "精选壁纸"
+			},
+			{
+				"name": "CloudPaste",
+				"url": "https://cloudpaste.xyf.us.ci/",
+				"img": "cloudflare.png",
+				"desc": "cloudflare文件管理与文本分享工具"
+			},
+			{
+				"name": "InspireMusic",
+				"url": "https://music.xyf.us.ci/",
+				"img": "cloudflare.png",
+				"desc": "现代化的纯前端音乐 APP"
+			},
+			{
+				"name": "cf-dns",
+				"url": "https://cfdns.xyf.us.ci/",
+				"img": "cloudflare.png",
+				"desc": "cloudflare优选域名"
+			},
+			{
+				"name": "edgetunnel",
+				"url": "https://edgetunnel.xyf.us.ci/admin",
+				"img": "cloudflare.png",
+				"desc": "edgetunnel 2.0 VLESS/Trojan 多功能面板"
+			},
+			{
+				"name": "CloudFlare-ImgBed",
+				"url": "https://imgbed.fanyanbalin.dpdns.org",
+				"img": "cloudflare.png",
+				"desc": "基于 CloudFlare 的开源文件托管解决方案（图床/文件床/网盘）"
+			},
+			{
+				"name": "NavSphere",
+				"url": "https://navsphere.fanyanbalin.fun",
+				"img": "cloudflare.png",
+				"desc": "一个基于 Github 存储的网址导航程序"
+			},
+			{
+				"name": "Cloudflare-Accel",
+				"url": "https://fly.xyf.us.ci",
+				"img": "cloudflare.png",
+				"desc": "基于 Cloudflare Workers 的 GitHub 和 Docker 加速服务，自动生成加速链接与命令"
+			},
+			{
+				"name": "Uptime Monitor",
+				"url": "https://uptime.fanyanbalin.fun",
+				"img": "vercel.png",
+				"desc": "基于 UptimeRobot API 的运行时间状态仪表板"
+			},
+			{
+				"name": "Notion Bookmark",
+				"url": "https://notion.fanyanbalin.fun",
+				"img": "vercel.png",
+				"desc": "Notion个人导航站"
+			},
+			{
+				"name": "云音乐",
+				"url": "https://www.wulihub.com.cn/gc/W8mGjG/index.html",
+				"img": "wulihub.png",
+				"desc": "alist-music"
+			},
+			{
+				"name": "网易云歌单解析",
+				"url": "https://www.wulihub.com.cn/gc/QRKeLw/index.html",
+				"img": "wulihub.png",
+				"desc": "音乐播放器"
+			}
+		],
+		"AI站点": [{
+				"name": "Kimi",
+				"url": "https://www.kimi.com/",
+				"img": "kimi.png",
+				"desc": "Kimi AI 擅长长文本处理、多语言对话、文件解析、PPT生成"
+			},
+			{
+				"name": "豆包",
+				"url": "https://www.doubao.com/chat/",
+				"img": "doubao.png",
+				"desc": "字节跳动旗下的 AI 助手"
+			},
+			{
+				"name": "通义千问",
+				"url": "https://www.tongyi.com/",
+				"img": "tongyi.png",
+				"desc": "通义，你的超级个人助理"
+			},
+			{
+				"name": "讯飞星火",
+				"url": "https://xinghuo.xfyun.cn",
+				"img": "xinghuo.png",
+				"desc": "讯飞星火-懂你的AI助手"
+			},
+			{
+				"name": "文心一言",
+				"url": "https://yiyan.baidu.com",
+				"img": "wenxin.png",
+				"desc": "讯飞星火-懂你的AI助手"
+			},
+			{
+				"name": "腾讯元宝",
+				"url": "https://yuanbao.tencent.com",
+				"img": "yuanbao.png",
+				"desc": "讯飞星火-懂你的AI助手"
+			},
+			{
+				"name": "DeepSeek",
+				"url": "https://chat.deepseek.com/",
+				"img": "deepseek.png",
+				"desc": "深度搜索AI，帮你写代码、读文件、写作各种创意内容，请把你的任务交给我吧"
+			},
+
+			{
+				"name": "问小白",
+				"url": "https://www.wenxiaobai.com/",
+				"img": "wenxiaobai.png",
+				"desc": "我是满血版 DeepSeek，实时在线，支持深度思考和联网搜索。免费不限次数"
+			},
+			{
+				"name": "小浣熊",
+				"url": "https://xiaohuanxiong.com/code/playground",
+				"img": "xiaohuanxiong.png",
+				"desc": "我是代码小浣熊，您的智能代码助手。您可以让我帮您写代码，或者问我任何技术问题。"
+			},
+
+			{
+				"name": "Z.ai",
+				"url": "https://chat.z.ai",
+				"img": "z.png",
+				"desc": "Z.ai 是一家专注于认知智能大模型研发的前沿技术公司，致力于“让机器像人一样思考”。"
+			},
+
+			{
+				"name": "当贝 AI",
+				"url": "https://ai.dangbei.com/chat",
+				"img": "dangbei.png",
+				"desc": "聚合全网优质大模型，为你提供极速、免费、不限量的大模型服务"
+			},
+			{
+				"name": "可灵 AI",
+				"url": "https://kling.kuaishou.com/",
+				"img": "kling.png",
+				"desc": "快手AI团队自研的视频生成大模型。生成的视频分辨率高达1080p，时长最高可达2分钟（帧率30fps），且支持自由的宽高比"
+			},
+			{
+				"name": "OpenAI",
+				"url": "https://chatgpt.com/",
+				"img": "chatgpt.png",
+				"desc": "ChatGPT 主站，需要科学上网"
+			},
+			{
+				"name": "MiniMax",
+				"url": "https://agent.minimax.io/",
+				"img": "minimax.png",
+				"desc": "MiniMax是一家全球人工智能基础模型公司。我们成立于 2022 年初，致力于通过我们的使命将人工智能前沿推进到 AGI，“与每个人一起智能”。"
+			},
+			{
+				"name": "Perplexity",
+				"url": "https://www.perplexity.ai/",
+				"img": "perplexity.png",
+				"desc": "提供精准的AI驱动搜索和即时问答，助力高效信息获取"
+			},
+			{
+				"name": "AI绘画提示词生成器",
+				"url": "https://gen.kejilion.pro/",
+				"img": "kejilion.png",
+				"desc": "支持: Stable Diffusion / Midjourney / Flux"
+			},
+			{
+				"name": "LMArena",
+				"url": "https://lmarena.ai/",
+				"img": "lmarena.png",
+				"desc": "加州大学伯克利分校推出的AI模型评估平台，基于让用户对不同AI模型的回答进行匿名投票，衡量模型的表现，可在 leaderboard 看到排行榜"
+			},
+
+			{
+				"name": "Microsoft Copilot",
+				"url": "https://copilot.microsoft.com/",
+				"img": "copilot.png",
+				"desc": "微软 Copilot 是一种集成在多种 Microsoft 产品中的人工智能助手，旨在提高工作效率和创造力"
+			},
+			{
+				"name": "EasyChat",
+				"url": "https://origin.eqing.tech/",
+				"img": "easychat.png",
+				"desc": "最简单的ChatGPT使用方式，支持以各种身份询问"
+			},
+			{
+				"name": "DatuChat",
+				"url": "https://datuchat.com/",
+				"img": "datuchat.png",
+				"desc": "DatuChat 构建于当今顶尖人工智能平台ChatGPT，不仅能聊天、翻译、写文章、作诗，也通过了谷歌和亚马逊的初级程序员面试"
+			},
+			{
+				"name": "MewXAI星月熊",
+				"url": "https://qr.mewx.art/",
+				"img": "mewxai.png",
+				"desc": "AI绘画、艺术二维码和艺术字"
+			},
+			{
+				"name": "AI写作",
+				"url": "https://xiezuocat.com/",
+				"img": "xiezuocat.png",
+				"desc": "秘塔写作猫是一款由AI赋能的写作工具，推敲用法、斟酌文法、改写文风，还可以续写文章"
+			},
+			{
+				"name": "AI角色对话",
+				"url": "https://www.sayloai.com/",
+				"img": "sayloai.png",
+				"desc": "Al驱动的故事角色扮演游戏应用，沉浸式的剧本互动体验"
+			},
+			{
+				"name": "AI音乐创作",
+				"url": "https://www.stableaudio.com/",
+				"img": "stableaudio.png",
+				"desc": "生成长达 3 分钟的高质量AI音频"
+			},
+			{
+				"name": "AI音乐创作（推荐）",
+				"url": "https://suno.com/",
+				"img": "suno.png",
+				"desc": "可能是目前最好用的Al音乐生成器"
+			}
+		],
+		"网络服务": [{
+				"name": "阿里云",
+				"url": "https://www.aliyun.com/",
+				"img": "aliyun.png",
+				"desc": "阿里云全栈云，ECS/OSS/数据库/CDN，企业数字化首选平台"
+			},
+			{
+				"name": "百度云",
+				"url": "https://cloud.baidu.com/",
+				"img": "baiduyun.png",
+				"desc": "百度智能云，AI＋云服务器＋大模型，一站式产业智能化方案"
+			},
+			{
+				"name": "cloudflare",
+				"url": "https://dash.cloudflare.com/",
+				"img": "cloudflare.png",
+				"desc": "Cloudflare控制台，全球CDN、边缘函数、ZeroTrust安全一键管理"
+			},
+			{
+				"name": "vercel",
+				"url": "https://vercel.com/",
+				"img": "vercel.png",
+				"desc": "Vercel前端云，Git Push自动部署，Edge Functions秒级全球分发"
+			},
+			{
+				"name": "netlify",
+				"url": "https://app.netlify.com/",
+				"img": "netlify.png",
+				"desc": "Netlify托管平台，静态网站CI/CD、边缘加速、表单与无服务器函数"
+			},
+			{
+				"name": "帽子云",
+				"url": "https://dash.maoziyun.com/",
+				"img": "maozi.png",
+				"desc": "帽子云轻量控制台，低价海外VPS、CDN、存储，一键开通即时上线"
+			},
+			{
+				"name": "wulihub",
+				"url": "https://www.wulihub.com.cn",
+				"img": "wulihub.png",
+				"desc": "Wulihub静态托管，国内高速节点"
+			},
+			{
+				"name": "claw cloud",
+				"url": "https://ap-northeast-1.run.claw.cloud/",
+				"img": "claw.png",
+				"desc": "提供云服务应用的部署功能，支持一键部署各种应用"
+			},
+			{
+				"name": "SQLPub",
+				"url": "https://sqlpub.com/",
+				"img": "sqlhub.png",
+				"desc": "SQLPub在线数据库，MySQL/PG共享实例，Web控制台秒开，支持导出与协作"
+			},
+			{
+				"name": "缤纷云",
+				"url": "https://console.bitiful.com/",
+				"img": "binfenyun.png",
+				"desc": "Bitiful对象存储控制台，兼容S3，国内三网加速"
+			},
+			{
+				"name": "括彩云",
+				"url": "https://www.kuocaicdn.com",
+				"img": "kuocaiyun.png",
+				"desc": "括彩CDN，海外节点+国内加速，免备案一键HTTPS，支持WebP与动态压缩"
+			},
+			{
+				"name": "硅云",
+				"url": "https://www.vpsor.cn/",
+				"img": "guiyun.png",
+				"desc": "提供长期价值、拥有长期服务愿景的专业云计算企业，主要提供香港云服务器、虚拟主机、域名注册服务"
+			},
+			{
+				"name": "spaceship",
+				"url": "https://www.spaceship.com/zh/",
+				"img": "spaceship.png",
+				"desc": "开启域名之旅"
+			},
+			{
+				"name": "digitalplat",
+				"url": "https://dash.domain.digitalplat.org/",
+				"img": "digitalplat.png",
+				"desc": "DigitalPlat 是一个全球性的非营利组织，致力于通过开源计划推动创新、包容性和协作"
+			},
+			{
+				"name": "ZoneABC",
+				"url": "https://zoneabc.net",
+				"img": "zoneabc.png",
+				"desc": "提供免费、可靠的子域名服务——并由 Cloudflare 提供企业级安全防护——来降低开发者、学生、教育工作者和开源社区进入门槛"
+			},
+			{
+				"name": "Edu域名",
+				"url": "https://regdm.edu.deal",
+				"img": "edu.png",
+				"desc": "本平台为教育用途提供免费的二级域名分发、解析和管理服务，旨在为教育工作者、学生及相关机构提供便捷的域名服务"
+			}
+		],
+		"网盘邮箱": [{
+				"name": "openList",
+				"url": "https://doc.oplist.org/",
+				"img": "openList.png",
+				"desc": "一个支持多种存储的文件列表程序，使用 Gin 和 SolidJS"
+			},
+			{
+				"name": "百度网盘",
+				"url": "https://pan.baidu.com",
+				"img": "baidu.png",
+				"desc": "安全存储、多端同步、资源丰富，国内主流云盘首选"
+			},
+			{
+				"name": "阿里网盘",
+				"url": "https://www.alipan.com",
+				"img": "ali.png",
+				"desc": "高速下载、超大空间、智能相册，阿里生态云存储利器"
+			},
+			{
+				"name": "夸克网盘",
+				"url": "https://pan.quark.cn",
+				"img": "quark.png",
+				"desc": "极速上传、高清播放、学习资料聚合，年轻用户效率神器"
+			},
+			{
+				"name": "123网盘",
+				"url": "https://www.123pan.com/",
+				"img": "123.png",
+				"desc": "免费高速、免登录下载、大文件分享，简洁易用的新兴网盘"
+			},
+			{
+				"name": "迅雷网盘",
+				"url": "https://pan.xunlei.com/",
+				"img": "xunlei.png",
+				"desc": "迅雷引擎加持，极速离线下载，高清云播，资源爱好者的存储利器"
+			},
+			{
+				"name": "移动网盘",
+				"url": "https://pan.xunlei.com/",
+				"img": "yidong.png",
+				"desc": "中国移动面向所有用户推出的一款安全、智能、不限速、移动用户免流量的产品。产品涵盖存储备份、多端同步、在线管理、群组分享四大核心能力"
+			},
+			{
+				"name": "QQ邮箱",
+				"url": "https://wx.mail.qq.com",
+				"img": "qqmail.png",
+				"desc": "QQ扫码秒登，多帐号聚合，超大附件一键发送"
+			},
+			{
+				"name": "163邮箱",
+				"url": "https://mail.163.com",
+				"img": "163mail.png",
+				"desc": "国内老牌，超大附件，垃圾邮件过滤精准"
+			},
+			{
+				"name": "Proton",
+				"url": "https://mail.proton.me",
+				"img": "proton.png",
+				"desc": "端对端加密，零追踪，瑞士隐私法规守护全球匿名邮箱"
+			},
+			{
+				"name": "Tuta",
+				"url": "https://app.tuta.com",
+				"img": "tuta.png",
+				"desc": "自动端到端加密，开源无广告，注册匿名"
+			},
+			{
+				"name": "139邮箱",
+				"url": "https://mail.10086.cn",
+				"img": "139mail.png",
+				"desc": "移动手机号即邮箱，免费短信提醒，一键转存附件至云盘"
+			},
+			{
+				"name": "88邮箱",
+				"url": "https://mail.88.com",
+				"img": "88mail.png",
+				"desc": "简洁免费，支持POP3/SMTP，老牌个人邮箱"
+			},
+			{
+				"name": "MoeMail",
+				"url": "https://moemail.app/",
+				"img": "moemail.png",
+				"desc": "萌萌哒临时邮箱服务"
+			},
+			{
+				"name": "22.DO",
+				"url": "https://22.do/zh/",
+				"img": "22do.png",
+				"desc": "无需注册，快速生成一个即用即弃的邮箱地址"
+			}
+		],
+		"网页工具": [{
+				"name": "MikuTools",
+				"url": "https://tools.miku.ac",
+				"img": "miku.png",
+				"desc": "轻量工具箱，支持数据查询、数据转换、文字处理、编程开发"
+			},
+			{
+				"name": "菜鸟工具箱",
+				"url": "https://www.jyshare.com/front-end/",
+				"img": "jyshare.png",
+				"desc": "RGB转HEX、AI注释/解析代码、文本比对、图片取色、字数统计、图片转base64"
+			},
+			{
+				"name": "文叔叔",
+				"url": "https://www.wenshushu.cn/",
+				"img": "wenshushu.png",
+				"desc": "临时收发文件"
+			},
+			{
+				"name": "图片/PDF工具箱",
+				"url": "https://www.11zon.com/zh-cn/",
+				"img": "11zon.png",
+				"desc": "11zon - 压缩图片、图片转换、图片裁剪、调整图片大小、图像旋转、图像合并、压缩PDF、转换PDF"
+			},
+			{
+				"name": "在线PDF工具",
+				"url": "https://tools.pdf24.org/zh/",
+				"img": "pdf24.png",
+				"desc": "免费无限制的在线 PDF 处理工具合集，包含 30 个 PDF 工具，合并、分割、编辑、压缩、格式转换..."
+			},
+			{
+				"name": "文件转换器",
+				"url": "https://cdkm.com/cn/",
+				"img": "cdkm.png",
+				"desc": "利用许多开源项目构建的新一代转换器，支持文档、图片、电子书、影音"
+			},
+			{
+				"name": "图片工具箱",
+				"url": "https://www.iloveimg.com/zh-cn/",
+				"img": "iloveimg.png",
+				"desc": "iloveimg - 压缩图片、加水印、html转图片、去背景、模糊面部、裁剪图片、调整图片、提升图片质量"
+			},
+			{
+				"name": "文件压缩器",
+				"url": "https://tiny.imagestool.com/zh-CN/",
+				"img": "imagestool.png",
+				"desc": "支持图片、PDF、视频、音频批量压缩，有效减小文件大小、浏览器操作，保护您的隐私"
+			},
+			{
+				"name": "压缩图片",
+				"url": "https://www.bejson.com/ui/compress_img/",
+				"img": "bejson.png",
+				"desc": "在线压缩图片"
+			},
+			{
+				"name": "Zippic",
+				"url": "https://www.zippic.cn/zh",
+				"img": "zippic.png",
+				"desc": "轻松压缩图片，无需云端上传，保护您的隐私"
+			},
+			{
+				"name": "Compress JPG",
+				"url": "https://compressjpg.io/zh-CN",
+				"img": "compressjpg.png",
+				"desc": "免费在线压缩 JPG、JPEG、PNG、WebP、GIF、AVIF、JXL 和 QOI 格式的图片，无需注册或登录"
+			},
+			{
+				"name": "图片无损放大",
+				"url": "https://waifu2x.udp.jp",
+				"img": "waifu2x.png",
+				"desc": "适合找不到高分辨率原图，N手图片模糊不清时提高清晰度用"
+			},
+			{
+				"name": "AI图片无损放大",
+				"url": "https://ai.nero.com/zh-cn/image-upscaler",
+				"img": "nero.png",
+				"desc": "免费的！一键放大图像和照片，几秒就可完成增强并下载"
+			},
+			{
+				"name": "图片颜色替换",
+				"url": "https://imgonline.tools/zh/replace-color",
+				"img": "imgonline.png",
+				"desc": "将图像中的一种颜色更改为另一种颜色（交换颜色）。还可以调整距离以替换相似的颜色并保留色调"
+			},
+			{
+				"name": "图片去水印",
+				"url": "https://lightpdf.cn/image-watermark-remover",
+				"img": "lightpdf.png",
+				"desc": "轻松批量移除图片中的水印 / 文字 / 标志 / 人物等，还搭配 AI 图像增强功能，让图片更清晰"
+			},
+			{
+				"name": "AI 自动抠图",
+				"url": "https://bgsub.cn",
+				"img": "bgsub.png",
+				"desc": "工具完全免费，能够自动化去除/替换图片背景"
+			},
+			{
+				"name": "图片背景色添加",
+				"url": "https://uutool.cn/png-bg/",
+				"img": "uutool.png",
+				"desc": "支持为PNG图片批量添加指定颜色的背景色"
+			},
+			{
+				"name": "图片锐化",
+				"url": "https://www.lzltool.cn/Image/SharpenImage",
+				"img": "lzltool.png",
+				"desc": "的在线免费工具，专为提升照片和图像质量而打造。它能够有效增加照片的清晰度与细节"
+			},
+			{
+				"name": "yandex 以图搜图",
+				"url": "https://yandex.com/images",
+				"img": "yandexImage.png",
+				"desc": "以图搜图，支持各种尺寸"
+			},
+			{
+				"name": "removebg",
+				"url": "https://www.remove.bg/",
+				"img": "removebg.png",
+				"desc": "去除照片背景"
+			},
+			{
+				"name": "图片识别代码",
+				"url": "https://screenshottocode.com/",
+				"img": "screenshottocode.png",
+				"desc": "放入屏幕截图并将其转换为干净的代码"
+			},
+			{
+				"name": "照片转电子扫描件/复印件",
+				"url": "https://tugaigai.com/image_scanner",
+				"img": "tugaigai.png",
+				"desc": "在线将照片转换为扫描后的电子扫描件和PDF复印件,无需打印机/扫描器"
+			},
+			{
+				"name": "SVG 在线编辑器",
+				"url": "https://www.jyshare.com/more/svgeditor/",
+				"img": "svgeditor.png",
+				"desc": "支持通过浏览器访问，实现打开本地 SVG 文件在线编辑"
+			},
+			{
+				"name": "进制转换",
+				"url": "https://www.8jz.cn/",
+				"img": "8jz.png",
+				"desc": "将数字在不同进制之间进行转换的工具"
+			},
+			{
+				"name": "RGB To Hex",
+				"url": "https://www.toolhelper.cn/Color/RGBToHex",
+				"img": "toolhelper.png",
+				"desc": "RGB颜色值与十六进制颜色码转换工具"
+			},
+			{
+				"name": "音频MIDI",
+				"url": "https://midi.martinic.com/zh/audio-to-midi",
+				"img": "martinic.png",
+				"desc": "音频转 MIDI"
+			},
+			{
+				"name": "文本转语音",
+				"url": "https://ttsmaker.cn",
+				"img": "ttsmaker.png",
+				"desc": "一款免费在线文本转语音工具，提供了多种语言和 300 种语音风格"
+			},
+			{
+				"name": "印章生成器",
+				"url": "https://tools.kalvinbg.cn/convenience/seal",
+				"img": "kalvinbg.png",
+				"desc": "kalvinbg 印章生成器。支持正圆、椭圆、方正印章"
+			},
+			{
+				"name": "在线字体查看器",
+				"url": "https://www.bejson.com/ui/font/",
+				"img": "bejson.png",
+				"desc": "在线字体查看器，支持 ttf、otf 和 woff 格式"
+			},
+
+			{
+				"name": "网络剪贴板",
+				"url": "https://netcut.cn/",
+				"img": "netcut.png",
+				"desc": "提供数据暂存和传送服务，可将文本数据或全格式文件数据上传到剪贴板中"
+			},
+
+
+
+			{
+				"name": "音频转换器",
+				"url": "https://audio-convert.com/cn",
+				"img": "audio-convert.png",
+				"desc": "支持MP3，WAV，M4A，FLAC，MIDI，OGG，AAC，M4R，WMA，OPUS，AIFF和MMF格式转换"
+			},
+			{
+				"name": "音乐解密下载",
+				"url": "https://demo.unlock-music.dev/",
+				"img": "unlock-music.png",
+				"desc": "在任何设备上解锁已购的加密音乐！支持 网易云音乐(ncm), QQ音乐(qmc, mflac, mgg), 酷狗音乐(kgm), 虾米音乐(xm), 酷我音乐(.kwm)"
+			},
+
+
+			{
+				"name": "视频编辑器",
+				"url": "https://www.video2edit.com/zh",
+				"img": "video2edit.png",
+				"desc": "旋转视频、剪辑视频、合并视频、比较视频、压缩视频、格式转换"
+			},
+			{
+				"name": "B站视频下载",
+				"url": "https://xbeibeix.com/api/bilibili/",
+				"img": "xbeibeix.png",
+				"desc": "输入视频地址，解析下载视频/音频。多种画质分辨率和格式可以按需选择"
+			},
+
+
+			{
+				"name": "分享屏幕",
+				"url": "https://pin.gl/",
+				"img": "pin.png",
+				"desc": "简单快捷投映屏幕或摄像头的在线工具"
+			},
+			{
+				"name": "简历生成器",
+				"url": "https://rxresu.me/dashboard/resumes",
+				"img": "rxresu.png",
+				"desc": "独一无二的简历生成器，保护你的隐私。安全、可定制可移植、开源且永久免费"
+			},
+			{
+				"name": "草料二维码",
+				"url": "https://cli.im/",
+				"img": "cli.png",
+				"desc": "二维码解码、文本链接转二维码"
+			},
+			{
+				"name": "AbeimAPI",
+				"url": "https://res.abeim.cn/api/",
+				"img": "abeim.png",
+				"desc": "稳定、快速、免费的 API 接口服务"
+			},
+			{
+				"name": "UApi",
+				"url": "https://uapis.cn/",
+				"img": "UApi.png",
+				"desc": "提供免费接口调用平台"
+			},
+			{
+				"name": "磁力在线播放",
+				"url": "https://webtor.io/",
+				"img": "webtor.png",
+				"desc": "免费在线种子磁力播放和下载工具，支持加载字幕，支持扩展程序"
+			},
+			{
+				"name": "libcimbar",
+				"url": "https://cimbar.org/",
+				"img": "cimbar.png",
+				"desc": "无网络环境下利用二维码传输文件，无需互联网/蓝牙/NFC等，所有数据都通过相机镜头传输。选择需要传输的文件，解码器是一个使用手机摄像头读取动画条形码的手机应用程序：手机打开APP，对准屏幕，传输开始会出现进度条。Android APP下载：https://github.com/sz3/cfc/releases"
+			},
+
+			{
+				"name": "时间轴生成器",
+				"url": "https://toolight.cn/func/img/free/time-line",
+				"img": "toolight.png",
+				"desc": "专业的时间轴图设计工具，适用于历史事件、公司发展、个人规划等场景，精准的历史事件时间轴图"
+			},
+			{
+				"name": "CAJ转PDF",
+				"url": "https://xpdf.cn/caj-to-pdf",
+				"img": "caj2pdf.png",
+				"desc": "CAJ转PDF工具是一款功能强大的软件，可以将中国知网文献格式CAJ转换成PDF格式，方便用户进行阅读和使用"
+			},
+			{
+				"name": "微信公众号文章下载",
+				"url": "https://changfengbox.top/wechat",
+				"img": "changfengbox.png",
+				"desc": "一款可以批量下载微信公众号文章内容的小工具，无需安装证书，支持Window、Macos支持下载微信公众号的历史消息，可以保存文章为html/mhtml/md/pdf/docx文件"
+			},
+			{
+				"name": "任务拆分器",
+				"url": "https://goblin.tools/",
+				"img": "goblin.png",
+				"desc": "将复杂任务分解为可管理步骤的在线工具"
+			},
+			{
+				"name": "营销大数据平台",
+				"url": "https://www.5118.com/",
+				"img": "5118.png",
+				"desc": "自媒体必备的工具网站，通过多维度数据分析，掌握关键词趋势和竞争情况，还可以进行高频词、疑问词快捷提取"
+			},
+			{
+				"name": "在线录制",
+				"url": "https://www.5118.com/",
+				"img": "luzhi.png",
+				"desc": "在线屏幕录制"
+			},
+			{
+				"name": "视频下载器",
+				"url": "https://flydownloader.org/zh-cn/",
+				"img": "flydown.png",
+				"desc": "快速、免费、简单。从100多个网站保存视频和图片，高效的视频下载工具"
+			}
+		],
+		"站长工具": [{
+				"name": "ITDOG",
+				"url": "https://www.itdog.cn/",
+				"img": "itdog.png",
+				"desc": "在线TCPing/TraceRoute/测速，一键检测网络质量与延迟"
+			},
+			{
+				"name": "站长工具",
+				"url": "https://tool.chinaz.com/",
+				"img": "chinaz.png",
+				"desc": "老牌站长工具站，提供SEO、备案、网速、Whois等全能查询"
+			},
+			{
+				"name": "拨测",
+				"url": "https://www.boce.com/",
+				"img": "boce.png",
+				"desc": "分布式网站测速＋宕机监控，支持国内多线路实时性能报告"
+			},
+			{
+				"name": "测速网",
+				"url": "https://www.cesu.net/",
+				"img": "cesuwang.png",
+				"desc": "全球200+节点网站测速、备案/污染/SSL查询与24h监控API"
+			},
+			{
+				"name": "PING0",
+				"url": "https://ip.ping0.cc/",
+				"img": "ping0.png",
+				"desc": "简洁IP库与在线Ping，秒查归属、ASN、威胁情报与连通性"
+			},
+			{
+				"name": "IPCheck",
+				"url": "https://ipcheck.ing/",
+				"img": "ipcheck.png",
+				"desc": "免登录批量IP检测，归属、端口、风险等级一键导出表格"
+			},
+			{
+				"name": "FOFA",
+				"url": "https://fofa.info/",
+				"img": "fofa.png",
+				"desc": "FOFA网络空间测绘引擎，快速检索全球在线设备、服务与漏洞"
+			},
+			{
+				"name": "狗狗查询",
+				"url": "https://www.ggcx.com/",
+				"img": "ggcx.png",
+				"desc": "支持域名WHOIS查询、反查、历史查询、备案查询、IP查询、污染查询、被墙查询、QQ和微信拦截查询、权重查询及域名估价等几十种查询功能"
+			},
+			{
+				"name": "Favicon Fetcher",
+				"url": "https://www.zhanid.com/tool/favicon-fetch.html",
+				"img": "zhanid.png",
+				"desc": "获取并下载网站 Favicon"
+			},
+			{
+				"name": "图标抓取工具",
+				"url": "https://gonglue.qinggl.com/app/img/icon.jsp",
+				"img": "gonglue.png",
+				"desc": "快速的定位网页的 favicon.ico 图标网址"
+			},
+			{
+				"name": "网速测试",
+				"url": "https://test.ustc.edu.cn/",
+				"img": "spend.png",
+				"desc": "中国科学技术大学测速网站(IPv4/IPv6)"
+			}
+		],
+		"技术工具": [{
+				"name": "爬虫工具库",
+				"url": "https://spidertools.cn/",
+				"img": "spidertools.png",
+				"desc": "Header格式化、Cookie格式化、Dict格式化、JS格式化、HTML格式化、url参数提取、url编码、url解码、html渲染、文本解码、JSON格式化"
+			},
+			{
+				"name": "K哥爬虫工具库",
+				"url": "https://www.kgtools.cn/",
+				"img": "kgtools.png",
+				"desc": "爬虫工具集，python编程学习工具，数据采集工具导航，AI工具集网站"
+			},
+			{
+				"name": "百川在线工具箱",
+				"url": "https://rivers.chaitin.cn/tools/home#hot",
+				"img": "rivers_chaitin.png",
+				"desc": "长亭百川云在线工具库"
+			},
+			{
+				"name": "在线小工具库",
+				"url": "https://www.iotool.cn/",
+				"img": "iotool.png",
+				"desc": "有趣的小工具集合"
+			},
+			{
+				"name": "The-X 密码学库",
+				"url": "https://the-x.cn/",
+				"img": "thex.png",
+				"desc": "The-X 在线工具箱 Base64 解码 AES RAS 解码 加密"
+			},
+			{
+				"name": "GetShell — 网安软件资源",
+				"url": "https://get-shell.com/",
+				"img": "getshell.png",
+				"desc": "收录大量网络安全相关的优质工具&漏洞信息等知识资源"
+			},
+			{
+				"name": "SpiderBox",
+				"url": "https://spiderbox.cn/",
+				"img": "spiderbox.png",
+				"desc": "SpiderBox - 虫盒 - 爬虫逆向资源导航站"
+			},
+			{
+				"name": "Toolbox",
+				"url": "https://app.timelessq.com/",
+				"img": "timelessq.png",
+				"desc": "所有数据处理都在客户端完成，不上传服务端；所有工具免费使用且无需登录"
+			},
+			{
+				"name": "BugKu工具库",
+				"url": "https://ctf.bugku.com/tools.html",
+				"img": "bugku.png",
+				"desc": "各种古典密码、与佛论禅、UUencode"
+			},
+			{
+				"name": "国密 HASH 相关工具库",
+				"url": "https://const.net.cn/tool/",
+				"img": "const.png",
+				"desc": "SM2、SM4、SM3、MD5、AES GCM 等工具"
+			},
+			{
+				"name": "md5.so",
+				"url": "http://md5.so/",
+				"img": "md5so.png",
+				"desc": "新晋强大的MD5查询软件"
+			},
+			{
+				"name": "MD5",
+				"url": "http://md5.cn/",
+				"img": "md5.png",
+				"desc": "强大的MD5查询软件，解密MD5哈希值"
+			},
+			{
+				"name": "SSL工具",
+				"url": "https://www.ssleye.com/ssltool/",
+				"img": "ssltool.png",
+				"desc": "提供证书工具、校验工具、SSL漏洞检测等多达20多种SSL工具，证书查看、测试证书生成、证书格式转换、CAA检测、ATS检测、小程序SSL检测、SSL漏洞检测等"
+			},
+			{
+				"name": "在线 Java 编译器",
+				"url": "https://www.jdoodle.com/online-java-compiler",
+				"img": "jdoodle.png",
+				"desc": "在线运行 Java 代码"
+			},
+			{
+				"name": "文本对比器",
+				"url": "https://www.diffchecker.com/text-compare/",
+				"img": "diffchecker.png",
+				"desc": "在线比较文本，并找出两个文本文件之间的差异"
+			},
+			{
+				"name": "HTML-Editor",
+				"url": "https://html.jerryz.com.cn/",
+				"img": "jerryz.png",
+				"desc": "HTML代码在线编辑器，可即时预览"
+			},
+			{
+				"name": "Javascript混淆",
+				"url": "https://www.lddgo.net/encrypt/js",
+				"img": "lddgo.png",
+				"desc": "在线Javascript混淆加密"
+			},
+			{
+				"name": "Javascript混淆",
+				"url": "https://www.jshaman.com/#free",
+				"img": "jshaman.png",
+				"desc": "提供 JavaScript 代码混淆加密，有免费和付费版"
+			},
+			{
+				"name": "JS解混淆",
+				"url": "https://js-deobfuscator.vercel.app/",
+				"img": "deobfuscator.png",
+				"desc": "JavaScript 通用去混淆器，代码还原利器"
+			},
+			{
+				"name": "JS解混淆",
+				"url": "http://www.cnlans.com:8887/",
+				"img": "cnlans.png",
+				"desc": "改自[愧怍]开源的JavaScript解混淆工具"
+			},
+			{
+				"name": "论文翻译",
+				"url": "https://pdf2zh.com/",
+				"img": "pdf2zh.png",
+				"desc": "支持格式化论文翻译，保留公式、表格等信息"
+			},
+			{
+				"name": "Mermaid 绘图工具",
+				"url": "https://mermaid-live.nodejs.cn/",
+				"img": "mermaid.png",
+				"desc": "官方 Mermaid 代码绘制图表"
+			},
+			{
+				"name": "Mermaid 在线绘图工具",
+				"url": "https://www.jyshare.com/front-end/9729/",
+				"img": "jyshare.png",
+				"desc": "支持使用 Mermaid 代码绘制流程图，序列图，甘特图，类图，状态图，饼图，实体关系图"
+			},
+			{
+				"name": "PlantUML 编辑器",
+				"url": "https://app.timelessq.com/office/plantuml-editor",
+				"img": "timelessq.png",
+				"desc": "在线 PlantUML 编辑器，快速创建各种 UML 图"
+			},
+			{
+				"name": "PlantUML 官方编辑工具",
+				"url": "https://www.plantuml.com/plantuml/uml",
+				"img": "plantuml.png",
+				"desc": "PlantUML 官方编辑工具，支持主题更换"
+			}
+		],
+		"影音娱乐": [{
+				"name": "网易云",
+				"url": "https://music.163.com",
+				"img": "wyy.png",
+				"desc": "发现好音乐，分享感动瞬间"
+			},
+			{
+				"name": "哔哩哔哩",
+				"url": "https://www.bilibili.com/",
+				"img": "bilibili.png",
+				"desc": "年轻人聚集的弹幕视频社区"
+			},
+			{
+				"name": "GD音乐台",
+				"url": "https://music.gdstudio.xyz/",
+				"img": "gdmusic.png",
+				"desc": "音乐试听/下载"
+			},
+			{
+				"name": "无损音乐",
+				"url": "https://flac.one/",
+				"img": "flac.png",
+				"desc": "无损生活 - 全网无损音乐免费下载，音乐搜索,音乐在线试听,下载,在线解析网"
+			},
+			{
+				"name": "歌曲宝",
+				"url": "https://www.gequbao.com/",
+				"img": "gequbao.png",
+				"desc": "MP3 音乐高品质在线免费下载"
+			},
+			{
+				"name": "米兔音乐",
+				"url": "https://www.qqmp3.vip/",
+				"img": "mitu.png",
+				"desc": "音乐搜索下载"
+			},
+			{
+				"name": "多瑙影视",
+				"url": "https://www.duonaovod.org/",
+				"img": "duonao.png",
+				"desc": "免费追剧-最新电视剧更新"
+			},
+			{
+				"name": "蘑菇影视",
+				"url": "https://www.5o5k.com/",
+				"img": "mogu.png",
+				"desc": "免费综艺、电影、电视剧更新"
+			},
+			{
+				"name": "蛋蛋赞影视",
+				"url": "https://www.dandanzan.club/",
+				"img": "dandanzan.png",
+				"desc": "免费追剧"
+			},
+			{
+				"name": "网飞猫",
+				"url": "https://www.ncat22.com/",
+				"img": "ncat.png",
+				"desc": "聚合了奈飞等流媒体资源的在线影视站"
+			},
+			{
+				"name": "爱壹帆",
+				"url": "https://www.iyf.lv/",
+				"img": "iyf.png",
+				"desc": "海外华人在线视频站，资源丰富，更新及时"
+			},
+			{
+				"name": "包子漫画",
+				"url": "https://baozimh.org/",
+				"img": "baozimh.png",
+				"desc": "免费看番-国漫"
+			},
+			{
+				"name": "colamanga 漫画",
+				"url": "https://www.colamanga.com/",
+				"img": "colamanga.png",
+				"desc": "提供优质的免费漫画阅读体验，拥有全球高武、大奉打更人、枯萎的花泪、全球冰封等"
+			},
+
+			{
+				"name": "koyso",
+				"url": "https://koyso.com/",
+				"img": "koyso.png",
+				"desc": "一个专注于提供单机游戏下载的网站。致力于为玩家提供丰富多样的游戏资源"
+			},
+			{
+				"name": "flysheep资源避难所",
+				"url": "https://www.flysheep6.com/",
+				"img": "flysheep6.png",
+				"desc": "游戏合集存档"
+			},
+			{
+				"name": "nexusmods",
+				"url": "https://www.nexusmods.com/",
+				"img": "nexusmods.png",
+				"desc": "目前全世界最大的游戏 Mod 分享平台"
+			},
+			{
+				"name": "风灵月影",
+				"url": "https://flingtrainer.com/",
+				"img": "flingtrainer.png",
+				"desc": "风灵月影丰富的修改器资源"
+			},
+			{
+				"name": "小云搜索",
+				"url": "https://yunso.net/",
+				"img": "yunso.png",
+				"desc": "网盘搜索引擎"
+			},
+			{
+				"name": "奈斯搜索",
+				"url": "https://www.niceso.fun/",
+				"img": "niceso.png",
+				"desc": "阿里云盘资源搜索网站"
+			}
+		],
+		"赛题平台": [{
+				"name": "hello ctf",
+				"url": "https://hello-ctf.com/",
+				"img": "hello-ctf.png",
+				"desc": "本项目旨在创建一本开源免费、新手友好的 CTF(Capture The Flag，夺旗赛) 入门教程"
+			},
+			{
+				"name": "vjudge",
+				"url": "https://vjudge.net/problem",
+				"img": "vjudge.png",
+				"desc": "ACM 选手题库，通过爬取其他OJ的题目，让我们可以直接在VJ上查找并提交各种OJ的题目"
+			},
+			{
+				"name": "力扣",
+				"url": "https://leetcode.cn/problemset/",
+				"img": "leetcode.png",
+				"desc": "海量技术面试题库，拥有算法、数据结构、系统设计等1000+题目"
+			},
+			{
+				"name": "牛客",
+				"url": "https://www.nowcoder.com/exam/intelligent",
+				"img": "nowcoder.png",
+				"desc": "牛客网公司真题，全网最全企业面试，面试真题模拟题库"
+			},
+			{
+				"name": "CTFTime",
+				"url": "https://ctftime.org/",
+				"img": "ctftime.png",
+				"desc": "较全的国际CTF赛事信息、各大赛事日历、较全的CTF战队信息、各大赛事WriteUp"
+			},
+			{
+				"name": "ctfshow",
+				"url": "https://ctf.show/",
+				"img": "ctfshow.png",
+				"desc": "萌新入门的好地方，拥有 1500+ 的原创题目，欢乐 有爱的学习氛围，超过 10000+ CTFer的共同打造"
+			},
+			{
+				"name": "nssctf",
+				"url": "https://www.nssctf.cn/index",
+				"img": "nssctf.png",
+				"desc": "nssctf by 探姬"
+			},
+			{
+				"name": "攻防世界",
+				"url": "https://adworld.xctf.org.cn/home/index",
+				"img": "xctf.png",
+				"desc": "亚洲最大网络安全攻防联赛XCTF联赛赛事资源信息及媒体发布平台，安全极客CTF赛事交流社区，专注于为网络安全、信息安全、白帽技术爱好者提供交流学习平台"
+			},
+			{
+				"name": "Bugku CTF",
+				"url": "https://ctf.bugku.com/challenges/index",
+				"img": "bugku.png",
+				"desc": "国内最活跃的CTF在线训练平台，网络安全爱好者首选。提供丰富的CTF、AWD、渗透加固题目，助力信息安全人才实战演练和技能提升"
+			},
+			{
+				"name": "CTFHub",
+				"url": "https://www.ctfhub.com/#/challenge",
+				"img": "ctfhub.png",
+				"desc": "专注网络安全、信息安全、白帽子技术的在线学习，实训平台"
+			},
+			{
+				"name": "封神台",
+				"url": "https://hack.zkaq.cn/",
+				"img": "zkaq.png",
+				"desc": "掌控安全在线演练靶场"
+			},
+			{
+				"name": "BUUCTF",
+				"url": "https://buuoj.cn/",
+				"img": "buuctf.png",
+				"desc": "一个 CTF 竞赛和训练平台，为各位 CTF 选手提供真实赛题在线复现等服务"
+			},
+			{
+				"name": "青少年CTF练习平台",
+				"url": "https://www.qsnctf.com/",
+				"img": "qsnctf.png",
+				"desc": "提升网络安全技能，挑战自我极限，题目较少"
+			},
+			{
+				"name": "洛谷",
+				"url": "https://www.luogu.com.cn/training/list",
+				"img": "luogu.png",
+				"desc": "致力于为参加noip、noi、acm的选手提供清爽、快捷的编程体验"
+			},
+			{
+				"name": "赛题征集平台",
+				"url": "https://love.dasctf.com/#/challenge",
+				"img": "dasctf.png",
+				"desc": "DASCTF 赛题征集"
+			},
+			{
+				"name": "猿人学平台",
+				"url": "https://www.python-spider.com/challenge/",
+				"img": "yuanrenxue.png",
+				"desc": "猿人学JS逆向、Android逆向平台"
+			},
+			{
+				"name": "ImaginaryCTF",
+				"url": "https://imaginaryctf.org/ArchivedChallenges",
+				"img": "imaginaryctf.png",
+				"desc": "归档：Crypto 为主的 CTF"
+			}
+		],
+		"学术资源": [{
+				"name": "OI Wiki",
+				"url": "https://oi-wiki.org/",
+				"img": "oiwiki.png",
+				"desc": "包含OI（Olympiad in Informatics，信息学奥林匹克竞赛）各大范畴的基础知识"
+			},
+			{
+				"name": "CTF Wiki",
+				"url": "https://ctf-wiki.org/",
+				"img": "ctfwiki.png",
+				"desc": "包含 CTF 各大范畴的基础知识"
+			},
+			{
+				"name": "OEIS",
+				"url": "https://oeis.org/",
+				"img": "oeis.png",
+				"desc": "一个网上可搜索的整数数列资料库，常用于解析数论"
+			},
+			{
+				"name": "Hello 算法",
+				"url": "https://www.hello-algo.com/",
+				"img": "hello-algo.png",
+				"desc": "动画图解、一键运行的数据结构与算法教程"
+			},
+			{
+				"name": "看雪论坛",
+				"url": "https://bbs.kanxue.com/",
+				"img": "kanxue.png",
+				"desc": "专注于PC、移动、智能设备安全研究及逆向工程的开发者社区"
+			},
+			{
+				"name": "先知社区",
+				"url": "https://xz.aliyun.com/news",
+				"img": "xz.png",
+				"desc": "阿里云旗下的网络安全技术分享平台，聚焦漏洞分析、渗透测试、代码审计等前沿技术领域"
+			},
+			{
+				"name": "吾爱破解",
+				"url": "https://www.52pojie.cn/index.php",
+				"img": "52pojie.png",
+				"desc": "深耕软件逆向工程与反病毒技术领域，包含多种破解软件，可以向坛友求助资源"
+			},
+			{
+				"name": "稀土掘金",
+				"url": "https://juejin.cn/",
+				"img": "juejin.png",
+				"desc": "面向中国开发者的技术社区平台，涵盖前端、后端、移动端、AI、区块链等全技术栈"
+			},
+			{
+				"name": "奇安信攻防社区",
+				"url": "https://forum.butian.net/",
+				"img": "qianxin.png",
+				"desc": "奇安信补天漏洞响应平台为用户打造的技术交流分享平台，社区以促进攻防技术的切磋与交流为目标"
+			},
+			{
+				"name": "精易论坛",
+				"url": "https://bbs.125.la/",
+				"img": "bbs.png",
+				"desc": "精易论坛——程序设计学习交流技术论坛"
+			},
+			{
+				"name": "FreeBuff",
+				"url": "https://www.freebuf.com/",
+				"img": "freebuf.png",
+				"desc": "成立于 2010 年。它以“关注黑客与极客”为口号，内容覆盖信息安全资讯、漏洞分析、攻防实战、CTF 比赛"
+			},
+			{
+				"name": "CTF 导航——移动安全",
+				"url": "https://www.ctfiot.com/yidonganquan",
+				"img": "ctfiot.png",
+				"desc": "移动安全、IOT安全、ICS安全、区块链安全"
+			},
+			{
+				"name": "夏冰软件",
+				"url": "https://www.jiamisoft.com/blog/jiamiyingyong",
+				"img": "jiamisoft.png",
+				"desc": "分享加密算法、加密技术、加密应用相关文章"
+			},
+			{
+				"name": "码农学习路线图",
+				"url": "https://roadmap.sh/roadmaps",
+				"img": "roadmap.png",
+				"desc": "面向开发人员的社区驱动型交互式路线图、文章和资源"
+			},
+			{
+				"name": "网安学习文章",
+				"url": "http://www.yxfzedu.com",
+				"img": "yxfzedu.png",
+				"desc": "密码应用,软件破解,软件安全,游戏外挂与反外挂_(゜-゜)つロ 逆向"
+			},
+			{
+				"name": "中文查找英文文献",
+				"url": "https://www.x-mol.com/",
+				"img": "x-mol.png",
+				"desc": "直接用中文查找英文文献，直接将所有英文文献标题和摘要翻译成中文"
+			},
+			{
+				"name": "AI 读文献",
+				"url": "https://resoomer.ai/en/",
+				"img": "resoomer.png",
+				"desc": "导入下载好的文献，AI 自动分析文献重点"
+			},
+			{
+				"name": "Algorithm Archive",
+				"url": "https://www.algorithm-archive.org/",
+				"img": "algorithm-archive.png",
+				"desc": "包含常见语言的常见重要算法指南"
+			},
+			{
+				"name": "计算机工具指南",
+				"url": "https://missing-semester-cn.github.io/",
+				"img": "missing-semester.png",
+				"desc": "计算机教育中缺失的一课：如何使用计算机相关的基础工具"
+			},
+			{
+				"name": "Android原生OS",
+				"url": "https://mi.fiime.cn/Android",
+				"img": "fiime.png",
+				"desc": "基于android的针对各种设备的开源操作系统，收录最全的安卓原生系统下载站点"
+			},
+			{
+				"name": "科研工具箱",
+				"url": "https://yanweb.top/",
+				"img": "yanweb.png",
+				"desc": "集合学术GPT、中英文文献查询、论文写作、查重降重、专利检索、期刊检索、院校查询、文献管理等众多功能的科研导航网站"
+			},
+			{
+				"name": "Zotero 插件商店",
+				"url": "https://zotero-chinese.com/plugins/",
+				"img": "zotero.png",
+				"desc": "文献管理工具 Zotero 中文社区"
+			},
+			{
+				"name": "教育漏洞报告平台",
+				"url": "https://src.sjtu.edu.cn/",
+				"img": "sjtu.png",
+				"desc": "面向全教育行业的漏洞报告平台。帮助提升教育系统各级各类学校、单位的信息系统和网站安全性"
+			},
+			{
+				"name": "ResearchGate",
+				"url": "https://www.researchgate.net/",
+				"img": "researchgate.png",
+				"desc": "⾯向全球科研⼯作者的专业社交⽹络平台，覆盖⾃然科学、⼯程、医学、社会科学等多个学科领域"
+			},
+			{
+				"name": "学者网",
+				"url": "https://www.scholat.com/scholarsearch-home.html",
+				"img": "scholat.png",
+				"desc": "全球学者库，系统收录了国内外主流学术期刊论文及学者信息, 是国内收录最多的学者库之一"
+			},
+			{
+				"name": "资源网站",
+				"url": "https://www.iiice.cn/",
+				"img": "iiice.png",
+				"desc": "下次一定 - 专门为白嫖怪开发的宝藏网站"
+			},
+			{
+				"name": "热盘搜",
+				"url": "http://www.repanso.com/",
+				"img": "repanso.png",
+				"desc": "百度云网盘搜索引擎，网盘云搜索服务。搜索电影、电视剧、小说、文档、资料等百度云资源"
+			},
+			{
+				"name": "Z-library",
+				"url": "https://zh.z-library.sk/",
+				"img": "z-lib.png",
+				"desc": "Zlibrary Z-library图书馆起始页面，防丢失：https://zlibrary.sodanav.com/、https://zlibxxs.xxsnav.com/"
+			},
+			{
+				"name": "Library Genesis",
+				"url": "https://libgen.li/",
+				"img": "libgen.png",
+				"desc": "Library Genesis 创世纪图书馆"
+			},
+			{
+				"name": "鸠摩搜索",
+				"url": "https://www.jiumodiary.com/",
+				"img": "jiumodiary.png",
+				"desc": "文档搜索引擎"
+			},
+			{
+				"name": "可显示影响因子的文献检索（主要是医学方面）",
+				"url": "https://www.pubmed.pro/home",
+				"img": "pubmed.png",
+				"desc": "查文献输入关键词自动推荐关联词+高引论文，可视化时间轴功能秒抓领域里程碑。读文献专业术语自动标解释，一键生成结构化摘要"
+			},
+			{
+				"name": "影响因子查询",
+				"url": "https://www.letpub.com/",
+				"img": "letpub.png",
+				"desc": "查询杂志影响因子的网站"
+			},
+			{
+				"name": "Sci-Hub",
+				"url": "https://sci-hub.ru/",
+				"img": "sci-hub.png",
+				"desc": "免费论文、书籍下载 将知识带给每个人"
+			},
+			{
+				"name": "arXiv",
+				"url": "https://arxiv.org/",
+				"img": "arxiv.png",
+				"desc": "论文预印本收集网站"
+			},
+			{
+				"name": "笔杆网",
+				"url": "https://www.bigan.net/",
+				"img": "bigan.png",
+				"desc": "检测文本内容是否由AI生成；查重+AIGC检测！一站式解决毕业论文重复问题！"
+			},
+			{
+				"name": "时光图书馆",
+				"url": "https://atimebook.com/",
+				"img": "atimebook.png",
+				"desc": "一个收录了各类经典文献、历史资料和文化资源的在线平台，大致内容有照片、课表、杂志、连环画、古籍、书画、乐谱、摄影、游记、文学、县志和老报纸等"
+			},
+			{
+				"name": "医药信息查询",
+				"url": "https://www.dayi.org.cn/",
+				"img": "dayi.png",
+				"desc": "中国医药信息查询平台，提供最权威医药、疾病信息查询"
+			},
+			{
+				"name": "识典古籍",
+				"url": "https://www.shidianguji.com/",
+				"img": "shidianguji.png",
+				"desc": "涵盖众多古籍的免费线上文库，有Al问答和网友读书笔记功能"
+			},
+			{
+				"name": "历史车轮",
+				"url": "https://www.lishichelun.com/tool",
+				"img": "lishichelun.png",
+				"desc": "用时间轴的形式展示历史上的人物生平和事件"
+			},
+			{
+				"name": "维修社区",
+				"url": "https://zh.ifixit.com/",
+				"img": "ifixit.png",
+				"desc": "号称世界上最大的维修社区，小到消费电子设备和各种小工具、服装，大到汽车卡车都有详细的维修教程"
+			},
+			{
+				"name": "几何指南",
+				"url": "https://jihezn.com",
+				"img": "jihezn.png",
+				"desc": "包含了各种木工图纸、材料信息和木工相关知识"
+			},
+			{
+				"name": "3D模型分享网站",
+				"url": "https://makerworld.com.cn/zh",
+				"img": "makerworld.png",
+				"desc": "大型的免费3D模型分享网站，模型下载下来就能直接打印"
+			},
+			{
+				"name": "元素周期表PRO",
+				"url": "https://pt.ziziyi.com",
+				"img": "ziziyi.png",
+				"desc": "孩子学化学的必备小网站，介绍元素详细信息"
+			},
+			{
+				"name": "英语真题在线",
+				"url": "https://zhenti.burningvocabulary.cn/",
+				"img": "zhenti.png",
+				"desc": "主要有历年考研英语、大学英语四级、大学英语六级、英语专八的历年考试真题试卷和答案，免费下载 PDF 真题试卷"
+			},
+			{
+				"name": "石墨文档",
+				"url": "https://shimo.im/",
+				"img": "shimo.png",
+				"desc": "支持多人实时协作的在线文档工具"
+			},
+			{
+				"name": "Rate My Professor",
+				"url": "https://www.ratemyprofessors.com/",
+				"img": "ratemyprofessors.png",
+				"desc": "了解国外导师信息，查询教授、学校等方面信息，打算出国的同学可以关注一下"
+			},
+			{
+				"name": "研究生导师点评网站",
+				"url": "https://pi-review.com/",
+				"img": "pi-review.png",
+				"desc": "免费公开，让研究生写点评评价导师，分享导师的信息，帮助之后的学生选择导师的网站。目前最大的问题就是网站上点评的数量太少，所以可能帮助还不大"
+			},
+			{
+				"name": "研控",
+				"url": "https://www.yankong.org/review",
+				"img": "yankong.png",
+				"desc": "免费,导师评价,导师推荐,导师点评,选导师,科研,分享,教授,交流,研究生,博士生"
+			}
+		],
+		"设计素材": [{
+				"name": "ASCII Art 字符画工具",
+				"url": "http://patorjk.com/software/taag",
+				"img": "patorjk.png",
+				"desc": "一个文字 banner 生成的利器，通过文本生成 ASCII art 字符画的在线网站"
+			},
+			{
+				"name": "图片转字符",
+				"url": "http://www.glassgiant.com/ascii/",
+				"img": "glassgiant.png",
+				"desc": "将图片转换为 ASCII 艺术文本，一堆字母、数字和符号"
+			},
+			{
+				"name": "设计资源平台",
+				"url": "https://iconscout.com/",
+				"img": "iconscout.png",
+				"desc": "提供超过840万个商用图标、插画、3D插画和Lottie动画的设计资源平台"
+			},
+			{
+				"name": "Pexels",
+				"url": "https://www.pexels.com/",
+				"img": "pexels.png",
+				"desc": "免费素材图片服务"
+			},
+			{
+				"name": "航拍素材",
+				"url": "https://unsplash.com/",
+				"img": "unsplash.png",
+				"desc": "全球航拍爱好者和专业摄影师的作品社区"
+			},
+			{
+				"name": "unsplash",
+				"url": "https://www.skypixel.com/",
+				"img": "skypixel.png",
+				"desc": "免版权的精美图片网站"
+			},
+			{
+				"name": "影视飓风素材库",
+				"url": "https://www.ysjf.com/material",
+				"img": "ysjf.png",
+				"desc": "国内免费超级棒的素材库，超级好的公司"
+			},
+			{
+				"name": "视频 DIY 素材",
+				"url": "https://www.spdiy.com/video",
+				"img": "spdiy.png",
+				"desc": "各种类型视频素材网站"
+			},
+			{
+				"name": "hippopx",
+				"url": "https://www.hippopx.com/",
+				"img": "hippopx.png",
+				"desc": "各种类型图片素材网站"
+			},
+			{
+				"name": "videezy",
+				"url": "https://www.videezy.com/",
+				"img": "videezy.png",
+				"desc": "部分免费的视频素材网站"
+			},
+			{
+				"name": "Flaticon",
+				"url": "https://www.flaticon.com/",
+				"img": "flaticon.png",
+				"desc": "丰富且免费的图标库"
+			},
+			{
+				"name": "可画",
+				"url": "https://www.canva.cn/",
+				"img": "canva.png",
+				"desc": "各类素材设计制作网站"
+			},
+			{
+				"name": "Color Hunt",
+				"url": "https://colorhunt.co/",
+				"img": "colorhunt.png",
+				"desc": "为设计和艺术项目获取色彩灵感"
+			},
+			{
+				"name": "Iconfont",
+				"url": "https://www.iconfont.cn/",
+				"img": "iconfont.png",
+				"desc": "阿里巴巴图标库，国内功能很强大且图标内容很丰富的矢量图标库"
+			},
+			{
+				"name": "菜鸟图标",
+				"url": "https://icon.sucai999.com",
+				"img": "sucai999.png",
+				"desc": "无需注册登录50万+图标免费用，连渐变/3D/动态图标都白嫖"
+			},
+			{
+				"name": "Bootstrap",
+				"url": "https://v3.bootcss.com/components",
+				"img": "bootcss.png",
+				"desc": "Bootstrap 自带了大量可复用的组件，包括字体图标、下拉菜单、导航、警告框、弹出框等更多功能"
+			},
+			{
+				"name": "Huggingface",
+				"url": "https://huggingface.co/",
+				"img": "huggingface.png",
+				"desc": "一个协作平台，其中托管了大量的用于机器学习的开源模型和数据集"
+			},
+			{
+				"name": "Whimsical",
+				"url": "https://whimsical.com/",
+				"img": "whimsical.png",
+				"desc": "提供包括流程图、线框图、思维导图和便签板等多种作图工具"
+			},
+			{
+				"name": "搜图神器",
+				"url": "https://www.soutushenqi.com/home",
+				"img": "soutushenqi.png",
+				"desc": "搜图神器官方网站-一键搜索聚合，海量图片资源免费下载！"
+			},
+			{
+				"name": "英文艺术字",
+				"url": "http://www.jiqie.com/a/34.htm",
+				"img": "jiqie.png",
+				"desc": "连笔英文艺术签名设计 英文字体在线生成器 Sign Generator"
+			},
+			{
+				"name": "Slackmojis",
+				"url": "https://slackmojis.com/",
+				"img": "slackmojis.png",
+				"desc": "免费emoji表情符号网站"
+			},
+			{
+				"name": "fontawesome",
+				"url": "https://fontawesome.com/v6/search",
+				"img": "fontawesome.png",
+				"desc": "一个可缩放的矢量图标工具包，可以使用CSS进行自定义"
+			},
+			{
+				"name": "xicons",
+				"url": "https://www.xicons.org/",
+				"img": "xicons.png",
+				"desc": "一个开源图标集，可以用在个人和商业项目的免费矢量图标"
+			},
+			{
+				"name": "免费正版高清照片素材库",
+				"url": "https://pixabay.com/zh/photos/",
+				"img": "pixabay.png",
+				"desc": "超过3.9百万的免版税库存照片"
+			},
+			{
+				"name": "免费设计资源库",
+				"url": "https://resourceboy.com/",
+				"img": "resourceboy.png",
+				"desc": "一个在线最好海量免费设计资源网站，提供免费海量设计资源，涵盖材质、笔刷、图案、mockup、艺术字、模型、纹理、文字效果、海报传单等等"
+			},
+			{
+				"name": "Notion 风格头像制作",
+				"url": "https://notion-avatar.vercel.app/zh",
+				"img": "notionavatar.png",
+				"desc": "一个生成 Notion 风格头像的在线工具"
+			},
+			{
+				"name": "思维导图流程图",
+				"url": "https://www.processon.com/diagrams",
+				"img": "processon.png",
+				"desc": "一个专业强大的在线作图工具，支持多种图形绘制，多人实时协作，AI快速生成，海量模板，知识社区等功能"
+			},
+			{
+				"name": "手写签名",
+				"url": "https://www.calligrapher.ai/",
+				"img": "calligrapher.png",
+				"desc": "随机生成手写风格的英文签名"
+			},
+			{
+				"name": "前端游乐场",
+				"url": "https://codepen.io/trending",
+				"img": "codepen.png",
+				"desc": "免费的前端代码托管服务，可以用来制作和测试页面的网站"
+			},
+			{
+				"name": "美璟世界",
+				"url": "https://www.mzgf.com/world",
+				"img": "mzgf.png",
+				"desc": "采用 8K+ 级 VR 游览标准录制了全球数百个名胜古迹、城市风景的 360° VR 全景录像"
+			},
+			{
+				"name": "在线 PS",
+				"url": "https://s.gd-share.cn/4nNI",
+				"img": "gd-share.png",
+				"desc": "一款专业精简的在线ps图片处理软件，免下载、免安装，直接在浏览器打开网页版就可随时随地用它修正"
+			},
+			{
+				"name": "田字格字帖生成器",
+				"url": "https://zitie.xueyuqu.com/",
+				"img": "zitie.png",
+				"desc": "提供了包括中文、英文、数字、拼音、控笔练习在内的五种类型字帖"
+			},
+			{
+				"name": "爱下电子书",
+				"url": "https://ixdzs8.com/",
+				"img": "ixdzs8.png",
+				"desc": "输入小说名、作者, 下载常见网文"
+			}
+		],
+		"其他": [],
+
+		"接码平台": [{
+				"name": "接码号",
+				"url": "https://jiemahao.com/",
+				"img": "jiemahao.png",
+				"desc": "免费接码平台（Free SMS Recieve），在线接收短信，接收短信验证码"
+			},
+			{
+				"name": "SMS-Activate",
+				"url": "https://sms-activate.io/cn",
+				"img": "sms-activate.png",
+				"desc": "在线接受短信的虚拟号码服务"
+			},
+			{
+				"name": "超级云短信接码平台",
+				"url": "https://www.supercloudsms.com/",
+				"img": "supercloudsms.png",
+				"desc": "支持在线接码，支持在线接收短信验证码，支持国外短信验证码，中国短信验证码，国外接码平台"
+			},
+			{
+				"name": "云短信接码平台",
+				"url": "https://www.yunduanxin.xyz/",
+				"img": "yunduanxin.png",
+				"desc": "在线接收中国、香港、美国、日本、澳大利亚、加拿大等128个国家短信验证码"
+			},
+			{
+				"name": "有信云短信",
+				"url": "https://www.zusms.com/",
+				"img": "zusms.png",
+				"desc": "一种免费服务，用于在线接收手机短信验证码，不需要注册"
+			}
+		],
+		"论文平台": [{
+				"name": "密码学电子印刷档案",
+				"url": "https://eprint.iacr.org/",
+				"img": "eprint.png",
+				"desc": "提供快速访问密码学最新研究成果的途径。论文由作者自行发布，未经任何审阅，仅核实其是否符合密码学范畴，并符合一些最低限度的录用标准和出版条件"
+			},
+			{
+				"name": "超星发现",
+				"url": "https://ss.zhizhen.com/",
+				"img": "zhizhen.png",
+				"desc": "超星发现系统，整合各高校内外的图书、期刊、报纸、学位论文、标准、专利等各类文献"
+			},
+			{
+				"name": "维普期刊",
+				"url": "https://qikan.cqvip.com/",
+				"img": "cqvip.png",
+				"desc": "【维普期刊官网】- 中文期刊服务平台"
+			},
+			{
+				"name": "中国知网",
+				"url": "https://www.cnki.net/",
+				"img": "cnki.png",
+				"desc": "提供中国学术文献、外文文献、学位论文、报纸、会议、年鉴、工具书等各类资源"
+			},
+			{
+				"name": "万方数据",
+				"url": "https://wanfangdata.com.cn/",
+				"img": "wanfangdata.png",
+				"desc": "万方数据知识服务平台-科研学习全流程支持服务平台"
+			},
+			{
+				"name": "论文评审和讨论平台",
+				"url": "https://openreview.net/",
+				"img": "openreview.png",
+				"desc": "致力于推动科学交流开放性的学术平台，提供开放同行评审、出版、访问、讨论等功能，还设有开放目录、推荐系统、API，且部分代码开源，汇聚众多学术会议资源，方便科研人员交流互动、获取前沿成果"
+			},
+			{
+				"name": "谷歌学术",
+				"url": "https://scholar.google.com/",
+				"img": "googlescholar.png",
+				"desc": "借助Google 学术搜索，您可以轻松地大范围搜索学术文献。搜索范围囊括众多知识领域和来源：文章、论文、图书、摘要和法院判决意见书"
+			},
+			{
+				"name": "DBLP-计算机科学参考文献",
+				"url": "https://dblp.uni-trier.de/",
+				"img": "dblp.png",
+				"desc": "计算机领域文献的统计网站，为每篇文章提供索引和记录。与此同时也会从文章作者的角度进行统计，为每个作者生成其科研工作发表记录"
+			},
+			{
+				"name": "IEEE Xplore",
+				"url": "https://ieeexplore.ieee.org/",
+				"img": "ieeexplore.png",
+				"desc": "学术文献数据库，主要提供计算机科学、电机工程学和电子学等相关领域文献"
+			},
+			{
+				"name": "Web Of Science",
+				"url": "https://webofscience.clarivate.cn/",
+				"img": "webofscience.png",
+				"desc": "一个领先的科学研究平台，提供全面的数据、指标和跨学科的见解"
+			},
+			{
+				"name": "ACM Digital Library",
+				"url": "https://dl.acm.org/",
+				"img": "acm.png",
+				"desc": "美国计算机协会数字图书馆全文数据库，所有 ICPS 论文都可免费获取"
+			}
+		],
+		"查重降重平台": [{
+				"name": "SpeedAI",
+				"url": "https://kuaipaper.com/home",
+				"img": "SpeedAI.png",
+				"desc": "优化文本内容，降低AI生成痕迹，使文章更具人文特色"
+			},
+			{
+				"name": "知网查重",
+				"url": "https://cx.cnki.net/main.html#/detectionResult",
+				"img": "cnki.png",
+				"desc": "单价2元/千字符，支持识别中文、英文、中英文混合文本"
+			},
+			{
+				"name": "PaperPass",
+				"url": "https://www.paperpass.com/panel/index",
+				"img": "paperpass.png",
+				"desc": "免费中文论文查重降重，提供职称、课题、高校毕业论文检测服务"
+			},
+			{
+				"name": "PaperYY",
+				"url": "https://staticxin.paperyy.com/page/aigc/index",
+				"img": "paperyy.png",
+				"desc": "提供 AIGC 免费论文检测与智能降重服务，精准识别ChatGPT等AI生成内容"
+			}
+		]
+	}
+}
