@@ -394,7 +394,7 @@ label {
 	border-radius: 0 !important;
 	box-shadow: var(--shadow-sm);
 	border-bottom: 1px solid var(--border-light);
-	backdrop-filter: blur(10px);
+	backdrop-filter: blur(6px);
 }
 
 .list-inline {
@@ -1362,17 +1362,17 @@ body[data-theme="dark"] .setting-item input[type="range"]::-moz-range-thumb {
 body.with-custom-bg {
 	background-size: cover;
 	background-position: center center;
-	background-attachment: fixed;
+	background-attachment: scroll;
 }
 
 body.with-custom-bg .page-container {
 	background-color: rgba(245, 245, 245, var(--content-overlay, 0.9));
-	backdrop-filter: blur(var(--content-blur, 8px));
+	backdrop-filter: blur(var(--content-blur, 2px));
 }
 
 body.with-custom-bg[data-theme="dark"] .page-container {
 	background-color: rgba(40, 44, 52, var(--content-overlay, 0.9));
-	backdrop-filter: blur(var(--content-blur, 8px));
+	backdrop-filter: blur(var(--content-blur, 2px));
 }
 
 /* ==================== 动画效果 ==================== */

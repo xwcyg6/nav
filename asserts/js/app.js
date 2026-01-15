@@ -281,7 +281,7 @@ const BackgroundModule = {
 	_getSettings() {
 		return Utils.storage.get(this.STORAGE_KEY, {
 			url: '',
-			opacity: 0.9
+			opacity: 1.0
 		});
 	},
 
