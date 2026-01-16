@@ -599,7 +599,11 @@ document.addEventListener('DOMContentLoaded', () => {
 	SettingsPanelModule.init();
 	BackgroundModule.init();
 	SearchModule.init();
-	ContentModule.init();
+	if ('requestIdleCallback' in window) {
+		requestIdleCallback(() => ContentModule.init(), { timeout: 500 });
+	} else {
+		setTimeout(() => ContentModule.init(), 120);
+	}
 	BackToTopModule.init();
 
 	// 延迟加载非关键脚本（今日诗词）

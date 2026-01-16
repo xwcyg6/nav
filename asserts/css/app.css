@@ -192,6 +192,11 @@ label {
 	contain-intrinsic-size: 1200px;
 }
 
+#links-container section {
+	content-visibility: auto;
+	contain-intrinsic-size: 320px;
+}
+
 /* 左侧目录布局 */
 .layout-with-sidebar {
 	position: relative;
