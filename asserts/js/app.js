@@ -405,28 +405,69 @@ const ContentModule = {
 	originalHTML: '',
 	itemsCache: [],
 	_cardClickHandler: null,
+	_dataPromise: null,
 
 	init() {
 		this.linksContainer = Utils.$('links-container');
 		if (!this.linksContainer) return;
 
+		this._renderSkeleton();
+		this.originalHTML = this.linksContainer.innerHTML;
 		this._cardClickHandler = this._handleCardClick.bind(this);
 		this.linksContainer.addEventListener('click', this._cardClickHandler);
 
 		this._loadData();
 	},
 
+	preloadData() {
+		if (!this._dataPromise) {
+			this._dataPromise = fetch('./data.json')
+				.then((response) => response.json())
+				.catch((error) => {
+					console.error('数据请求失败:', error);
+					return null;
+				});
+		}
+		return this._dataPromise;
+	},
+
 	// 加载数据
 	async _loadData() {
 		try {
-			const response = await fetch('./data.json');
-			const data = await response.json();
+			const data = await this.preloadData();
+			if (!data) {
+				this._showLoadError();
+				return;
+			}
 			this._renderLinks(data);
 			this.originalHTML = this.linksContainer.innerHTML;
 			this._setupSiteSearch();
 		} catch (error) {
 			console.error('数据加载失败:', error);
+			this._showLoadError();
 		}
+	},
+
+	_renderSkeleton() {
+		const placeholderCards = Array.from({
+			length: 8
+		}).map(() => `
+            <div class="col-sm-3">
+                <div class="xe-widget xe-conversations box2 skeleton-card">
+                    <div class="xe-comment-entry">
+                        <div class="skeleton-avatar"></div>
+                        <div class="skeleton-lines">
+                            <div class="skeleton-line short"></div>
+                            <div class="skeleton-line"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>`).join('');
+		this.linksContainer.innerHTML = `<section><div class="row">${placeholderCards}</div></section>`;
+	},
+
+	_showLoadError() {
+		this.linksContainer.innerHTML = '<p class="links-error">链接加载失败，请稍后重试。</p>';
 	},
 
 	// 渲染链接（使用片段减少回流）
@@ -592,6 +633,9 @@ const BackToTopModule = {
 	}
 };
 
+// 预加载导航数据，避免等待事件回调后才发起请求，并暴露给侧边栏复用
+window.WebNavDataPromise = ContentModule.preloadData();
+
 // ==================== 应用初始化 ====================
 document.addEventListener('DOMContentLoaded', () => {
 	// 按依赖顺序初始化各模块
@@ -599,11 +643,7 @@ document.addEventListener('DOMContentLoaded', () => {
 	SettingsPanelModule.init();
 	BackgroundModule.init();
 	SearchModule.init();
-	if ('requestIdleCallback' in window) {
-		requestIdleCallback(() => ContentModule.init(), { timeout: 500 });
-	} else {
-		setTimeout(() => ContentModule.init(), 120);
-	}
+	ContentModule.init();
 	BackToTopModule.init();
 
 	// 延迟加载非关键脚本（今日诗词）

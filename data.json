@@ -367,7 +367,7 @@
 			},
 			{
 				"name": "CloudFlare-ImgBed",
-				"url": "https://imgbed.fanyanbalin.dpdns.org",
+				"url": "https://imgbed.139248.xyz",
 				"img": "cloudflare.png",
 				"desc": "基于 CloudFlare 的开源文件托管解决方案（图床/文件床/网盘）"
 			},
