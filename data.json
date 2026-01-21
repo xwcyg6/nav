@@ -81,8 +81,8 @@
 		"常用": [{
 				"id": "type-baidu",
 				"value": "https://www.baidu.com/s?wd=",
-				"placeholder": "百度一下，你就知道",
-				"name": "百度",
+				"placeholder": "百度一下，你就知道"，
+				"name": "百度"，
 				"color": "#2100e0"
 			},
 			{
@@ -113,7 +113,7 @@
 				"name": "Github",
 				"color": "#000000"
 			}
-		],
+		]，
 		"搜索": [{
 				"id": "type-search",
 				"value": "https://www.baidu.com/s?wd=",
@@ -163,7 +163,7 @@
 				"placeholder": "只输 ip 地址",
 				"name": "PING检测",
 				"color": "#00599e"
-			},
+			}，
 			{
 				"id": "type-links",
 				"value": "https://link.chinaz.com/",
@@ -334,6 +334,12 @@
 				"url": "https://cloudpaste.xyf.us.ci/",
 				"img": "cloudflare.png",
 				"desc": "cloudflare文件管理与文本分享工具"
+			},
+			{
+				"name": "CloudDrop",
+				"url": "https://clouddrop.xyf.us.ci/",
+				"img": "cloudflare.png",
+				"desc": "现代化、安全的点对点文件共享工具，基于 Cloudflare Workers 构建"
 			},
 			{
 				"name": "InspireMusic",
