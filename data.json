@@ -56,10 +56,10 @@
 			"title": "学术资源"
 		},
 		"设计素材": {
-			"href": "#设计素材",
+			"href": "#设计素材"，
 			"icon": "fa-solid fa-marker",
 			"title": "设计素材"
-		},
+		}，
 		"论坛博客": {
 			"href": "#论坛博客",
 			"icon": "fa-solid fa-blog",
@@ -79,7 +79,7 @@
 	},
 	"search": {
 		"常用": [{
-				"id": "type-baidu",
+				"id": "type-baidu"，
 				"value": "https://www.baidu.com/s?wd=",
 				"placeholder": "百度一下，你就知道"，
 				"name": "百度"，
@@ -235,7 +235,7 @@
 				"placeholder": "搜索宝贝",
 				"name": "淘宝",
 				"color": "#f40"
-			},
+			}，
 			{
 				"id": "type-jd",
 				"value": "https://search.jd.com/Search?keyword=",
@@ -335,12 +335,7 @@
 				"img": "cloudflare.png",
 				"desc": "cloudflare文件管理与文本分享工具"
 			},
-			{
-				"name": "CloudDrop",
-				"url": "https://clouddrop.xyf.us.ci/",
-				"img": "cloudflare.png",
-				"desc": "现代化、安全的点对点文件共享工具，基于 Cloudflare Workers 构建"
-			},
+			
 			{
 				"name": "InspireMusic",
 				"url": "https://music.xyf.us.ci/",
